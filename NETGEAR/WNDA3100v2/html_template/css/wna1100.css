@@ -1,0 +1,128 @@
+@charset "utf-8";
+html {
+	overflow-Y: scroll;
+}
+body {
+	font: 10px normal Arial, Helvetica, sans-serif;
+	margin: 0;
+	padding: 0;
+	background-color:#EAEAEA;
+}
+*, * focus {
+	outline: none;
+	margin: 0;
+	padding: 0;
+}
+
+DIV.container {
+	width: 475px;
+	margin: 0 auto;
+}
+
+DIV.clm_odd {
+	width:100%;
+	background-color:#FFFFFF;
+}
+DIV.clm_even {
+	width:100%;
+	background-color:#EAEAEA;
+}
+
+div.trigger {
+	height: 54px;
+	width:100%;
+	vertical-align:top;
+	cursor:pointer;
+}
+
+.toggle_container {
+	width:100%;
+	height:35px;
+	overflow: hidden;
+}
+.toggle_container TABLE.more {
+	width:100%;
+	height:100%;
+	font-size: 12px;
+	border:none;
+}
+TD.mleft {
+	text-align:left;
+}
+TD.mright {
+	text-align:right;
+	padding-right:5px;
+}
+
+TABLE.head {
+	width:100%;
+	height:54px;
+}
+TD.hdevi {
+	width:45px; text-align:center;
+}
+TD.hdname {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bold;
+	height:24px;
+}
+TD.hdconn {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bold;
+	height:24px;
+	text-align:right;
+	padding-right:3px;
+}
+TD.hdsec {
+	height:30px;
+}
+TD.hdsign {
+	height:30px;
+	text-align:right;
+	padding-right:5px;
+	vertical-align:top;
+}
+TD.isec {
+	padding-right:2px;
+	padding-bottom:3px;
+}
+TD.csec {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	padding-bottom:1px;
+}
+
+INPUT.bt_norm {
+	background: transparent url(button.png) no-repeat;
+	width:120px; height:23px;
+	text-align:center; vertical-align:middle;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:12px; font-weight:bold; letter-spacing:normal;
+	color:#FFFFFF; border:none;
+	outline: none; cursor:pointer;
+}
+INPUT.bt_norm2 {
+	background: transparent url(button-1.png) no-repeat;
+	width:130px; height:23px;
+	text-align:center; vertical-align:middle;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:12px; font-weight:bold; letter-spacing:normal;
+	color:#FFFFFF; border:none;
+	outline: none; cursor:pointer;
+}
+INPUT.bt_norm3 {
+	background: transparent url(button-2.png) no-repeat;
+	width:140px; height:23px;
+	text-align:center; vertical-align:middle;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:10px; font-weight:bold; letter-spacing:normal;
+	color:#FFFFFF; border:none;
+	outline: none; cursor:pointer;
+}
+SPAN.bt_spc {
+	width:10px;
+}
+
